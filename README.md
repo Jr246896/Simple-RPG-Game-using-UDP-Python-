@@ -1,0 +1,3 @@
+This is a simple RPG game that allows users to allocte 10 points towards four different attributes: sword, shield, healing potion, and slaying potion.
+There are four predfined usernames and passwords that the users use to log in and their game data is saved to the server.
+Program utilizes UDP transfer protocols to enable users to upload avatars to the server and download the avatars of existing users. 
